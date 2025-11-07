@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Image Stylizer",
+  "description": "Upload an image of a model, person, or character, and use Gemini to generate a stylized, old-fashioned version of it.",
+  "requestFramePermissions": []
+}
